@@ -1,0 +1,23 @@
+[target.wasm32-wasip1-threads]
+runner = [
+    "wasmtime",
+    "run",
+    "-Sthreads=y",
+    "--env",
+    "RUST_MIN_STACK=16777216",
+    "--env",
+    "RUST_BACKTRACE=full",
+    "--",
+]
+
+[target.wasm32-wasi-preview1-threads]
+runner = [
+    "wasmtime",
+    "run",
+    "-Sthreads=y",
+    "--env",
+    "RUST_MIN_STACK=16777216",
+    "--env",
+    "RUST_BACKTRACE=full",
+    "--",
+]
